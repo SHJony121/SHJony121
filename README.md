@@ -52,7 +52,7 @@
 <h2 align="center">Contribution arcade</h2>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/pacman-dark.svg"><img width="774" src="assets/pacman.svg" alt="Pac-Man and ghosts playing across Jony’s contribution graph"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/pacman-dark.svg"><img width="100%" src="assets/pacman.svg" alt="Pac-Man and ghosts playing across Jony’s contribution graph"></picture>
 </p>
 
 <h2 align="center">GitHub stats</h2>
