@@ -1,29 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 68" width="500" height="68" role="img" aria-label="Hi, I’m Jony!">
-  <title>Hi, I’m Jony!</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 68" width="500" height="68" role="img" aria-label="Hey there, I’m Jony!">
+  <title>Hey there, I’m Jony!</title>
   <defs>
-    <clipPath id="line"><rect class="type" x="87" y="0" width="316" height="68"/></clipPath>
+    <clipPath id="line"><rect class="type" x="37" y="0" width="426" height="68"/></clipPath>
   </defs>
   <style>
-    text{font-family:Consolas,Menlo,"Liberation Mono",monospace;font-size:39px;font-weight:700;fill:#087db5}
+    text{font-family:Consolas,Menlo,"Liberation Mono",monospace;font-size:37px;font-weight:700;fill:#087db5}
     .caret{fill:#41a212}
-    .world{visibility:hidden}
     @media (prefers-color-scheme: dark){text{fill:#57c7ff}.caret{fill:#a7f666}}
     @media (prefers-reduced-motion:no-preference){
-      .type{animation:typing 8s steps(13,end) infinite}
-      .cursor{animation:travel 8s steps(13,end) infinite}
+      .type{animation:typing 1.35s steps(20,end) both}
+      .cursor{animation:travel 1.35s steps(20,end) both}
       .caret{animation:blink .75s step-end infinite}
-      .name{animation:first 8s steps(1,end) infinite}
-      .world{animation:second 8s steps(1,end) infinite}
     }
-    @keyframes typing{0%,27%,48%,70%,92%,100%{width:316px}34%,77%{width:0px}}
-    @keyframes travel{0%,27%,48%,70%,92%,100%{transform:translateX(0)}34%,77%{transform:translateX(-316px)}}
-    @keyframes first{0%,77%,100%{visibility:visible}34%{visibility:hidden}}
-    @keyframes second{0%,77%,100%{visibility:hidden}34%{visibility:visible}}
+    @keyframes typing{from{width:0}to{width:426px}}
+    @keyframes travel{from{transform:translateX(-426px)}to{transform:translateX(0)}}
     @keyframes blink{50%{opacity:0}}
   </style>
   <g clip-path="url(#line)">
-    <text class="name" x="88" y="46" textLength="313" lengthAdjust="spacingAndGlyphs">Hi, I’m Jony!</text>
-    <text class="world" x="88" y="46" textLength="313" lengthAdjust="spacingAndGlyphs">Hello, World!</text>
+    <text x="38" y="46" textLength="422" lengthAdjust="spacingAndGlyphs">Hey there, I’m Jony!</text>
   </g>
-  <g class="cursor"><rect class="caret" x="405" y="14" width="3" height="39" rx="1"/></g>
+  <g class="cursor"><rect class="caret" x="465" y="16" width="3" height="37" rx="1"/></g>
 </svg>
