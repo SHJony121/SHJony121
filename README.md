@@ -52,10 +52,14 @@
 <h2 align="center">GitHub stats</h2>
 
 <p align="center">
-  <a href="https://github.com/SHJony121#js-contribution-activity-description"><img width="448" src="assets/activity.svg" alt="Public contributions in the last year, current streak and longest streak"></a>
+  <a href="https://github.com/SHJony121"><img width="384" src="assets/overview.svg" alt="Public stars, commits, pull requests, issues, repositories with commits and percentage of PRs merged"></a>
+  <a href="https://github.com/SHJony121#js-contribution-activity-description"><img width="384" src="assets/activity.svg" alt="Lifetime public contributions, current streak and longest streak"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/SHJony121"><img width="322" src="assets/overview.svg" alt="Public GitHub stats: stars, commits, pull requests, issues and project repositories"></a>
-  <a href="https://github.com/SHJony121?tab=repositories"><img width="322" src="assets/languages.svg" alt="Most used languages by code size across my public repositories"></a>
+  <a href="https://github.com/SHJony121?tab=repositories"><img width="494" src="assets/languages.svg" alt="Most used languages by code size across my public projects"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/SHJony121#js-contribution-activity-description"><picture><source media="(max-width: 660px)" srcset="assets/monthly-mobile.svg"><img width="774" src="assets/monthly.svg" alt="Monthly public contributions over the last year, public repositories, account age and followers"></picture></a>
 </p>
