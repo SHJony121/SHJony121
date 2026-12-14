@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="338" height="192" viewBox="0 0 338 192" role="img" aria-labelledby="title desc">
+<title id="title">Top language by project</title>
+<desc id="desc">BlueprintIQ uses 50.4% TypeScript by code size. Blind-Shot uses 93.3% TypeScript by code size. Networking uses 100% Python by code size.</desc>
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#f0f6fc;font-size:14px}
+.mono,.big,.data{font-family:Consolas,'Liberation Mono',monospace}
+.label{fill:#bfcbda}.mono{fill:#57c7ff;font-weight:700;font-size:17px}
+.head{font-size:17px;font-weight:650}.data{font-size:15px;font-weight:700}
+.big{font-size:45px;letter-spacing:-2px;font-weight:700;fill:#57c7ff}
+.meta{fill:#afbed0;font-size:13px}.bold{font-weight:600}
+</style>
+<rect x=".5" y=".5" width="337" height="191" rx="11" fill="#101621" stroke="#303b4b"/>
+<text x="19" y="31" class="mono">{}</text>
+<text x="51" y="31" class="head">Top language by project</text>
+<g fill="#57c7ff"><rect x="287" y="20" width="7" height="7" opacity=".26"/><rect x="299" y="20" width="7" height="7" opacity=".57"/><rect x="311" y="20" width="7" height="7"/></g>
+
+<text x="20" y="66" class="bold">BlueprintIQ</text>
+<text x="318" y="66" text-anchor="end" class="label">TypeScript <tspan dx="4" class="data">50.4%</tspan></text>
+<rect x="20" y="75" width="298" height="7" rx="3.5" fill="#2a374a"/>
+<rect x="20" y="75" width="150.19" height="7" rx="3.5" fill="#57c7ff"/>
+<text x="20" y="109" class="bold">Blind-Shot</text>
+<text x="318" y="109" text-anchor="end" class="label">TypeScript <tspan dx="4" class="data">93.3%</tspan></text>
+<rect x="20" y="118" width="298" height="7" rx="3.5" fill="#2a374a"/>
+<rect x="20" y="118" width="278.03" height="7" rx="3.5" fill="#57c7ff"/>
+<text x="20" y="152" class="bold">Networking</text>
+<text x="318" y="152" text-anchor="end" class="label">Python <tspan dx="4" class="data">100%</tspan></text>
+<rect x="20" y="161" width="298" height="7" rx="3.5" fill="#2a374a"/>
+<rect x="20" y="161" width="298.00" height="7" rx="3.5" fill="#ffdc66"/>
+</svg>
