@@ -1,26 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="338" height="192" viewBox="0 0 338 192" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="192" viewBox="0 0 448 192" role="img" aria-labelledby="title desc">
 <title id="title">Public GitHub activity</title>
-<desc id="desc">15 Dec 2025 – 14 Dec 2026. 145 contributions on 19 days. Longest streak of 5 days.</desc>
+<desc id="desc">145 public contributions. Current streak, 1 days. Longest streak, 5 days. 14 Dec 2025 – 14 Dec 2026.</desc>
 <style>
 text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#f0f6fc;font-size:14px}
-.mono,.big,.data{font-family:Consolas,'Liberation Mono',monospace}
-.label{fill:#bfcbda}.mono{fill:#a7f666;font-weight:700;font-size:17px}
-.head{font-size:17px;font-weight:650}.data{font-size:15px;font-weight:700}
-.big{font-size:45px;letter-spacing:-2px;font-weight:700;fill:#a7f666}
-.meta{fill:#afbed0;font-size:13px}.bold{font-weight:600}
+.head{font-size:17px;font-weight:650}
+.mono,.number{font-family:Consolas,'Liberation Mono',monospace;font-weight:700}
+.mono{fill:#a7f666;font-size:16px}
+.number{font-size:30px}
+.meta{fill:#aebed1;font-size:13px}
+.label{fill:#c5d0dd}
 </style>
-<rect x=".5" y=".5" width="337" height="191" rx="11" fill="#101621" stroke="#303b4b"/>
+<rect x=".5" y=".5" width="447" height="191" rx="11" fill="#101621" stroke="#344151"/>
 <text x="19" y="31" class="mono">&gt;_</text>
 <text x="51" y="31" class="head">Public GitHub activity</text>
-<g fill="#a7f666"><rect x="287" y="20" width="7" height="7" opacity=".26"/><rect x="299" y="20" width="7" height="7" opacity=".57"/><rect x="311" y="20" width="7" height="7"/></g>
-
-<text x="80" y="99" text-anchor="middle" class="big" style="font-size:45px">145</text>
-<text x="80" y="122" class="label" text-anchor="middle">Contributions</text>
-<path d="M149 63V128" stroke="#364152"/>
-<text x="167" y="84" class="label">Active days</text>
-<text x="318" y="84" text-anchor="end" class="data">19</text>
-<text x="167" y="115" class="label">Best streak</text>
-<text x="318" y="115" text-anchor="end" class="data">5 days</text>
-<path d="M20 146H318" stroke="#303b4b"/>
-<text x="169" y="174" text-anchor="middle" class="meta">15 Dec 2025 – 14 Dec 2026</text>
+<path d="M151 59v85M297 59v85M19 155H429" stroke="#344151"/><circle cx="224" cy="91" r="31" stroke="#67d8ff" stroke-width="2.5" fill="#172736"/><text x="78" y="101" text-anchor="middle" class="number" style="font-size:30px">145</text>
+<text x="78" y="138" text-anchor="middle" class="label">Contributions</text><text x="224" y="101" text-anchor="middle" class="number" style="font-size:30px">1</text>
+<text x="224" y="138" text-anchor="middle" class="label">Current streak</text><text x="369" y="101" text-anchor="middle" class="number" style="font-size:30px">5</text>
+<text x="369" y="138" text-anchor="middle" class="label">Longest streak</text><text x="224" y="176" text-anchor="middle" class="meta">14 Dec 2025 – 14 Dec 2026</text>
 </svg>
