@@ -15,16 +15,27 @@ jobs:
   refresh:
     if: github.repository == 'SHJony121/SHJony121'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-      - name: Render the public statistics cards and Pac-Man animation
+      - name: Render public statistics cards
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/stats.py
+      - name: Generate Pac-Man with abozanona/pacman-contribution-graph
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: SHJony121
+          games: pacman
+      - name: Copy upstream Pac-Man SVGs into the README assets
+        run: |
+          test -s dist/pacman-contribution-graph.svg
+          test -s dist/pacman-contribution-graph-dark.svg
+          cp dist/pacman-contribution-graph.svg assets/pacman.svg
+          cp dist/pacman-contribution-graph-dark.svg assets/pacman-dark.svg
       - name: Update images when their contents change
         run: |
-          git add -- assets/activity.svg assets/overview.svg assets/languages.svg assets/monthly.svg assets/monthly-mobile.svg assets/pacman.svg
+          git add -- assets/activity.svg assets/overview.svg assets/languages.svg assets/monthly.svg assets/monthly-mobile.svg assets/pacman.svg assets/pacman-dark.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
