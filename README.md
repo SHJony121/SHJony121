@@ -49,6 +49,12 @@
   <img src="assets/backend.svg" width="302" alt="FastAPI, Socket.IO, Vite, Docker">
 </p>
 
+<h2 align="center">Contribution arcade</h2>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/pacman-dark.svg"><img width="774" src="assets/pacman.svg" alt="Pac-Man and ghosts playing across Jony’s contribution graph"></picture>
+</p>
+
 <h2 align="center">GitHub stats</h2>
 
 <p align="center">
@@ -64,8 +70,3 @@
   <a href="https://github.com/SHJony121#js-contribution-activity-description"><picture><source media="(max-width: 660px)" srcset="assets/monthly-mobile.svg"><img width="774" src="assets/monthly.svg" alt="Monthly public contributions over the last year, public repositories, account age and followers"></picture></a>
 </p>
 
-<h2 align="center">Contribution arcade</h2>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/pacman-dark.svg"><img width="774" src="assets/pacman.svg" alt="Pac-Man and ghosts playing across Jony’s contribution graph"></picture>
-</p>
