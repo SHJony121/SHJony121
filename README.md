@@ -35,9 +35,9 @@
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/shahriar-hasan-jony/"><img src="assets/linkedin.svg" width="105" alt="LinkedIn"></a>
-  <a href="https://www.facebook.com/shahriar.hasan.7524"><img src="assets/facebook.svg" width="113" alt="Facebook"></a>
-  <a href="mailto:shahriarhasan12020@gmail.com"><img src="assets/email.svg" width="83" alt="Email Jony"></a>
+  <a href="https://www.linkedin.com/in/shahriar-hasan-jony/" title="LinkedIn"><img src="assets/linkedin.svg" width="24" height="24" alt="LinkedIn"></a>&nbsp;
+  <a href="https://www.facebook.com/shahriar.hasan.7524" title="Facebook"><img src="assets/facebook.svg" width="24" height="24" alt="Facebook"></a>&nbsp;
+  <a href="mailto:shahriarhasan12020@gmail.com" title="Email Jony"><img src="assets/email.svg" width="24" height="24" alt="Email Jony"></a>
 </p>
 
 <br clear="all">
