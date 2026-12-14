@@ -1,27 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="338" height="220" viewBox="0 0 338 220" role="img" aria-labelledby="title desc">
-<title id="title">Most used languages</title>
-<desc id="desc">TypeScript 53.1%. Python 44.2%. CSS 1.5%. JavaScript 0.8%. Other 0.4%</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="494" height="184" viewBox="0 0 494 184" role="img" aria-labelledby="title desc">
+<title id="title">Most used languages</title><desc id="desc">TypeScript 53.10%, Python 44.23%, CSS 1.45%, JavaScript 0.78%, Dockerfile 0.24%, Shell 0.17%, HTML 0.03%</desc>
 <style>
-text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#f0f6fc;font-size:14px}
-.head{font-size:17px;font-weight:650}
-.mono,.number{font-family:Consolas,'Liberation Mono',monospace;font-weight:700}
-.mono{fill:#57c7ff;font-size:16px}
-.number{font-size:30px}
-.meta{fill:#aebed1;font-size:13px}
-.label{fill:#c5d0dd}
+text{font-family:'Segoe UI',-apple-system,Arial,sans-serif;font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:no-preference){
+.sweep{animation:reveal 1.2s cubic-bezier(.21,.8,.35,1) both}
+@keyframes reveal{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.flame{animation:flicker 2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes flicker{0%,100%{transform:rotate(-5deg) scale(1,.92)}48%{transform:rotate(5deg) scale(.94,1.06)}}
+}
 </style>
-<rect x=".5" y=".5" width="337" height="219" rx="11" fill="#101621" stroke="#344151"/>
-<text x="19" y="31" class="mono">{}</text>
-<text x="51" y="31" class="head">Most used languages</text>
-<defs><clipPath id="bar"><rect x="20" y="51" width="298" height="9" rx="4.5"/></clipPath></defs><rect x="20.000" y="51" width="158.235" height="9" fill="#57c7ff" clip-path="url(#bar)"/><circle cx="24" cy="83" r="4" fill="#57c7ff"/>
-<text x="37" y="87" class="label">TypeScript</text>
-<text x="317" y="87" text-anchor="end">53.1%</text><rect x="178.235" y="51" width="131.809" height="9" fill="#ffdc66" clip-path="url(#bar)"/><circle cx="24" cy="105" r="4" fill="#ffdc66"/>
-<text x="37" y="109" class="label">Python</text>
-<text x="317" y="109" text-anchor="end">44.2%</text><rect x="310.044" y="51" width="4.336" height="9" fill="#bba0ff" clip-path="url(#bar)"/><circle cx="24" cy="127" r="4" fill="#bba0ff"/>
-<text x="37" y="131" class="label">CSS</text>
-<text x="317" y="131" text-anchor="end">1.5%</text><rect x="314.380" y="51" width="2.311" height="9" fill="#ff9d73" clip-path="url(#bar)"/><circle cx="24" cy="149" r="4" fill="#ff9d73"/>
-<text x="37" y="153" class="label">JavaScript</text>
-<text x="317" y="153" text-anchor="end">0.8%</text><rect x="316.691" y="51" width="1.309" height="9" fill="#73849c" clip-path="url(#bar)"/><circle cx="24" cy="171" r="4" fill="#73849c"/>
-<text x="37" y="175" class="label">Other</text>
-<text x="317" y="175" text-anchor="end">0.4%</text><text x="20" y="202" class="meta">Public repositories · by code size</text>
+<rect x=".5" y=".5" width="493" height="183" rx="10" fill="#191c2b" stroke="#333c54"/>
+<text x="22" y="32" font-size="20" fill="#84b4ff" font-weight="700" text-anchor="start">Most used languages</text>
+<text x="472" y="31" font-size="13" fill="#b7c0da" font-weight="500" text-anchor="end">Public code by size</text>
+<defs><clipPath id="bar"><rect x="22" y="49" width="450" height="10" rx="5"/></clipPath></defs>
+<rect x="22.0000" y="49" width="238.9448" height="10" fill="#469de6" clip-path="url(#bar)"/>
+<circle cx="27" cy="81" r="5" fill="#469de6"/>
+<text x="40" y="86" font-size="14.5" fill="#f3f5ff" font-weight="550" text-anchor="start">TypeScript</text>
+<text x="231" y="86" font-size="14.5" fill="#5de4d1" font-weight="600" text-anchor="end">53.10%</text>
+<rect x="260.9448" y="49" width="199.0408" height="10" fill="#ffda62" clip-path="url(#bar)"/>
+<circle cx="27" cy="106" r="5" fill="#ffda62"/>
+<text x="40" y="111" font-size="14.5" fill="#f3f5ff" font-weight="550" text-anchor="start">Python</text>
+<text x="231" y="111" font-size="14.5" fill="#5de4d1" font-weight="600" text-anchor="end">44.23%</text>
+<rect x="459.9856" y="49" width="6.5472" height="10" fill="#bd92ff" clip-path="url(#bar)"/>
+<circle cx="27" cy="131" r="5" fill="#bd92ff"/>
+<text x="40" y="136" font-size="14.5" fill="#f3f5ff" font-weight="550" text-anchor="start">CSS</text>
+<text x="231" y="136" font-size="14.5" fill="#5de4d1" font-weight="600" text-anchor="end">1.45%</text>
+<rect x="466.5328" y="49" width="3.4901" height="10" fill="#f98971" clip-path="url(#bar)"/>
+<circle cx="27" cy="156" r="5" fill="#f98971"/>
+<text x="40" y="161" font-size="14.5" fill="#f3f5ff" font-weight="550" text-anchor="start">JavaScript</text>
+<text x="231" y="161" font-size="14.5" fill="#5de4d1" font-weight="600" text-anchor="end">0.78%</text>
+<rect x="470.0229" y="49" width="1.0624" height="10" fill="#48d6dc" clip-path="url(#bar)"/>
+<circle cx="268" cy="81" r="5" fill="#48d6dc"/>
+<text x="281" y="86" font-size="14.5" fill="#f3f5ff" font-weight="550" text-anchor="start">Dockerfile</text>
+<text x="472" y="86" font-size="14.5" fill="#5de4d1" font-weight="600" text-anchor="end">0.24%</text>
+<rect x="471.0853" y="49" width="0.7780" height="10" fill="#8bd788" clip-path="url(#bar)"/>
+<circle cx="268" cy="106" r="5" fill="#8bd788"/>
+<text x="281" y="111" font-size="14.5" fill="#f3f5ff" font-weight="550" text-anchor="start">Shell</text>
+<text x="472" y="111" font-size="14.5" fill="#5de4d1" font-weight="600" text-anchor="end">0.17%</text>
+<rect x="471.8633" y="49" width="0.1367" height="10" fill="#e67bb5" clip-path="url(#bar)"/>
+<circle cx="268" cy="131" r="5" fill="#e67bb5"/>
+<text x="281" y="136" font-size="14.5" fill="#f3f5ff" font-weight="550" text-anchor="start">HTML</text>
+<text x="472" y="136" font-size="14.5" fill="#5de4d1" font-weight="600" text-anchor="end">0.03%</text>
 </svg>

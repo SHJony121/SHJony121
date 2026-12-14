@@ -1,20 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="448" height="192" viewBox="0 0 448 192" role="img" aria-labelledby="title desc">
-<title id="title">Public GitHub activity</title>
-<desc id="desc">145 public contributions. Current streak, 1 days. Longest streak, 5 days. 14 Dec 2025 – 14 Dec 2026.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="200" viewBox="0 -3 384 200" role="img" aria-labelledby="title desc">
+<title id="title">Public contribution streaks</title><desc id="desc">148 lifetime public contributions since 1 Feb 2019. Current streak of 1 days. Longest streak of 5 days.</desc>
 <style>
-text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#f0f6fc;font-size:14px}
-.head{font-size:17px;font-weight:650}
-.mono,.number{font-family:Consolas,'Liberation Mono',monospace;font-weight:700}
-.mono{fill:#a7f666;font-size:16px}
-.number{font-size:30px}
-.meta{fill:#aebed1;font-size:13px}
-.label{fill:#c5d0dd}
+text{font-family:'Segoe UI',-apple-system,Arial,sans-serif;font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:no-preference){
+.sweep{animation:reveal 1.2s cubic-bezier(.21,.8,.35,1) both}
+@keyframes reveal{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.flame{animation:flicker 2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes flicker{0%,100%{transform:rotate(-5deg) scale(1,.92)}48%{transform:rotate(5deg) scale(.94,1.06)}}
+}
 </style>
-<rect x=".5" y=".5" width="447" height="191" rx="11" fill="#101621" stroke="#344151"/>
-<text x="19" y="31" class="mono">&gt;_</text>
-<text x="51" y="31" class="head">Public GitHub activity</text>
-<path d="M151 59v85M297 59v85M19 155H429" stroke="#344151"/><circle cx="224" cy="91" r="31" stroke="#67d8ff" stroke-width="2.5" fill="#172736"/><text x="78" y="101" text-anchor="middle" class="number" style="font-size:30px">145</text>
-<text x="78" y="138" text-anchor="middle" class="label">Contributions</text><text x="224" y="101" text-anchor="middle" class="number" style="font-size:30px">1</text>
-<text x="224" y="138" text-anchor="middle" class="label">Current streak</text><text x="369" y="101" text-anchor="middle" class="number" style="font-size:30px">5</text>
-<text x="369" y="138" text-anchor="middle" class="label">Longest streak</text><text x="224" y="176" text-anchor="middle" class="meta">14 Dec 2025 – 14 Dec 2026</text>
+<rect x=".5" y=".5" width="383" height="193" rx="10" fill="#191c2b" stroke="#333c54"/>
+<path d="M128 29V165M256 29V165" stroke="#35415c" stroke-width="1.4"/>
+<circle cx="192" cy="75" r="39" fill="none" stroke="#84b4ff" stroke-width="4"/>
+<rect x="179" y="22" width="26" height="20" fill="#191c2b"/>
+<g transform="translate(181 18)"><path class="flame" fill="#5de4d1" d="M12 0C15 8 7 8 9 15Q4 13 5 8C-4 19 5 27 12 26C23 26 27 10 12 0Z"/><path fill="#191c2b" d="M13 13C14 17 7 18 9 22C12 28 20 20 13 13Z"/></g>
+<text x="64" y="85" font-size="30" fill="#84b4ff" font-weight="700" text-anchor="middle">148</text>
+<text x="64" y="139" font-size="13.5" fill="#f3f5ff" font-weight="600" text-anchor="middle">Contributions</text>
+<text x="64" y="163" font-size="12" fill="#b7c0da" font-weight="500" text-anchor="middle">Since Feb 2019</text>
+<text x="192" y="85" font-size="30" fill="#c299ff" font-weight="700" text-anchor="middle">1</text>
+<text x="192" y="139" font-size="13.5" fill="#5de4d1" font-weight="600" text-anchor="middle">Current streak</text>
+<text x="192" y="163" font-size="12" fill="#b7c0da" font-weight="500" text-anchor="middle">14 Dec 2026</text>
+<text x="320" y="85" font-size="30" fill="#84b4ff" font-weight="700" text-anchor="middle">5</text>
+<text x="320" y="139" font-size="13.5" fill="#f3f5ff" font-weight="600" text-anchor="middle">Longest streak</text>
+<text x="320" y="163" font-size="12" fill="#b7c0da" font-weight="500" text-anchor="middle">11–15 Oct 2026</text>
 </svg>

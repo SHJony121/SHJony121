@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="774" height="218" viewBox="0 0 774 218" role="img" aria-labelledby="title desc">
+<title id="title">Monthly public contributions</title><desc id="desc">145 public contributions last year. 3 public repositories. Joined February 2019. 10 followers. Dec 2025 2, Jan 2026 7, Feb 2026 0, Mar 2026 0, Apr 2026 0, May 2026 0, Jun 2026 0, Jul 2026 0, Aug 2026 0, Sep 2026 1, Oct 2026 130, Nov 2026 3, Dec 2026 2</desc>
+<style>
+text{font-family:'Segoe UI',-apple-system,Arial,sans-serif;font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:no-preference){
+.sweep{animation:reveal 1.2s cubic-bezier(.21,.8,.35,1) both}
+@keyframes reveal{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.flame{animation:flicker 2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes flicker{0%,100%{transform:rotate(-5deg) scale(1,.92)}48%{transform:rotate(5deg) scale(.94,1.06)}}
+}
+</style>
+<rect x=".5" y=".5" width="773" height="217" rx="10" fill="#191c2b" stroke="#333c54"/>
+<text x="22" y="34" font-size="21" fill="#84b4ff" font-weight="700" text-anchor="start">@SHJony121</text>
+<path transform="translate(22 58)" d="M1 8h3l2.5-6L10 14l2.3-6H15" fill="none" stroke="#c299ff" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="71" font-size="15" fill="#f3f5ff" font-weight="500" text-anchor="start">145 public contributions last year</text>
+<path transform="translate(22 92)" d="M2 12.7V3a1.5 1.5 0 0 1 1.5-1.5H13V11H3.7a1.7 1.7 0 0 0 0 3.4H5m5 0h3V11M5 4v4" fill="none" stroke="#c299ff" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="105" font-size="15" fill="#f3f5ff" font-weight="500" text-anchor="start">3 public repositories</text>
+<path transform="translate(22 126)" d="M8 1.4a6.6 6.6 0 1 0 .01 0M8 4v4l3 2" fill="none" stroke="#c299ff" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="139" font-size="15" fill="#f3f5ff" font-weight="500" text-anchor="start">Joined February 2019</text>
+<path transform="translate(22 160)" d="M6 2a2.8 2.8 0 1 0 .01 0M1 14a5 5 0 0 1 10 0m0-12a2.8 2.8 0 0 1 0 5.6m1 2a4.5 4.5 0 0 1 3 4.4" fill="none" stroke="#c299ff" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="173" font-size="15" fill="#f3f5ff" font-weight="500" text-anchor="start">10 followers</text>
+<path d="M297 24V194" stroke="#35415c"/>
+<text x="325" y="36" font-size="15" fill="#5de4d1" font-weight="650" text-anchor="start">Monthly contributions</text>
+<text x="753" y="36" font-size="12.5" fill="#b7c0da" font-weight="500" text-anchor="end">14 Dec 2025 – 14 Dec 2026</text>
+<defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#ca9cff" stop-opacity=".96"/><stop offset="1" stop-color="#9267fd" stop-opacity=".35"/></linearGradient></defs>
+<path d="M329 172H725" stroke="#35415c"/>
+<text x="734" y="176" font-size="11" fill="#b7c0da" font-weight="500" text-anchor="start">0</text>
+<path d="M329 146H725" stroke="#35415c"/>
+<text x="734" y="150" font-size="11" fill="#b7c0da" font-weight="500" text-anchor="start">40</text>
+<path d="M329 120H725" stroke="#35415c"/>
+<text x="734" y="124" font-size="11" fill="#b7c0da" font-weight="500" text-anchor="start">80</text>
+<path d="M329 94H725" stroke="#35415c"/>
+<text x="734" y="98" font-size="11" fill="#b7c0da" font-weight="500" text-anchor="start">120</text>
+<path d="M329 68H725" stroke="#35415c"/>
+<text x="734" y="72" font-size="11" fill="#b7c0da" font-weight="500" text-anchor="start">160</text>
+<path d="M329.0 170.70C342.86 170.70 348.14 167.45 362.00 167.45C375.86 167.45 381.14 172.00 395.00 172.00C408.86 172.00 414.14 172.00 428.00 172.00C441.86 172.00 447.14 172.00 461.00 172.00C474.86 172.00 480.14 172.00 494.00 172.00C507.86 172.00 513.14 172.00 527.00 172.00C540.86 172.00 546.14 172.00 560.00 172.00C573.86 172.00 579.14 172.00 593.00 172.00C606.86 172.00 612.14 171.35 626.00 171.35C639.86 171.35 645.14 87.50 659.00 87.50C672.86 87.50 678.14 170.05 692.00 170.05C705.86 170.05 711.14 170.70 725.00 170.70V172H329Z" fill="url(#area)"/>
+<path d="M329.0 170.70C342.86 170.70 348.14 167.45 362.00 167.45C375.86 167.45 381.14 172.00 395.00 172.00C408.86 172.00 414.14 172.00 428.00 172.00C441.86 172.00 447.14 172.00 461.00 172.00C474.86 172.00 480.14 172.00 494.00 172.00C507.86 172.00 513.14 172.00 527.00 172.00C540.86 172.00 546.14 172.00 560.00 172.00C573.86 172.00 579.14 172.00 593.00 172.00C606.86 172.00 612.14 171.35 626.00 171.35C639.86 171.35 645.14 87.50 659.00 87.50C672.86 87.50 678.14 170.05 692.00 170.05C705.86 170.05 711.14 170.70 725.00 170.70" fill="none" stroke="#c299ff" stroke-width="2.4"/>
+<text x="329.0" y="196" font-size="12" fill="#b7c0da" font-weight="500" text-anchor="middle">Dec</text>
+<text x="395.0" y="196" font-size="12" fill="#b7c0da" font-weight="500" text-anchor="middle">Feb</text>
+<text x="461.0" y="196" font-size="12" fill="#b7c0da" font-weight="500" text-anchor="middle">Apr</text>
+<text x="527.0" y="196" font-size="12" fill="#b7c0da" font-weight="500" text-anchor="middle">Jun</text>
+<text x="593.0" y="196" font-size="12" fill="#b7c0da" font-weight="500" text-anchor="middle">Aug</text>
+<text x="659.0" y="196" font-size="12" fill="#b7c0da" font-weight="500" text-anchor="middle">Oct</text>
+<circle cx="659.00" cy="87.50" r="3.5" fill="#5de4d1"/>
+<text x="659.0" y="77.5" font-size="12" fill="#f3f5ff" font-weight="700" text-anchor="middle">Oct · 130</text>
+<text x="725.0" y="196" font-size="12" fill="#b7c0da" font-weight="500" text-anchor="middle">Dec</text>
+</svg>
