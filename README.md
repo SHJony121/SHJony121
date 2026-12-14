@@ -1,3 +1,7 @@
+<p align="right">
+  <a href="https://github.com/antonkomarev/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=SHJony121&amp;label=Profile%20views&amp;color=087db5&amp;style=flat" alt="Profile views" height="20"></a>
+</p>
+
 <h1 align="center">
   <img src="assets/hi.svg" alt="Hey there, I’m Jony!" width="480">
 </h1>
@@ -11,20 +15,23 @@
   <img src="assets/python.gif" width="85" alt="Python" title="Python"> <img src="assets/git.gif" width="85" alt="Git" title="Git"> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github.gif" width="85" alt="GitHub" title="GitHub"></picture>
 </p>
 
+<h2>About me</h2>
+
 <p>
   <img align="right" width="45%" src="assets/vr.gif" alt="Pixel art skeleton wearing a VR headset and holding a green floppy disk">
-  📐 <strong><a href="https://github.com/SHJony121/BlueprintIQ">BlueprintIQ</a></strong><br>
-  My PDF checker matched <a href="https://github.com/SHJony121/BlueprintIQ#a-real-cad-drawing">all 15 dimensions</a> to their lines on a SolidWorks drawing.
+  I’m a CSE undergrad at the University of Dhaka. I like building tools for engineering workflows and apps people can use together in real time.
 </p>
 
 <p>
-  🎮 <strong><a href="https://github.com/SHJony121/Blind-Shot">Blind Shot</a></strong><br>
-  In this <a href="https://github.com/SHJony121/Blind-Shot#screenshots">3D browser game</a>, you have seconds to memorize everyone’s position before they vanish.
+  🛠️ I work mainly with <strong>Python</strong> and <strong>TypeScript</strong>.
 </p>
 
 <p>
-  🎧 <strong><a href="https://github.com/SHJony121/Networking">Networking</a></strong><br>
-  <a href="https://github.com/Mdsadmansakib">Md. Sadman Sakib</a> and I built a video chat app with <a href="https://github.com/SHJony121/Networking/blob/master/common/protocol.py">Python sockets</a>.
+  🌱 I’m interested in how AI and machine learning can help solve engineering problems.
+</p>
+
+<p>
+  📬 Find me on LinkedIn or reach me by email.
 </p>
 
 <p>
@@ -32,6 +39,8 @@
   <a href="https://www.linkedin.com/in/shahriar-hasan-jony/"><img src="assets/linkedin.svg" width="105" alt="LinkedIn"></a>
   <a href="mailto:shahriarhasan12020@gmail.com"><img src="assets/email.svg" width="83" alt="Email Jony"></a>
 </p>
+
+<br clear="all">
 
 <h2 align="center">Languages &amp; tools</h2>
 
@@ -43,6 +52,10 @@
 <h2 align="center">GitHub stats</h2>
 
 <p align="center">
-  <a href="https://github.com/SHJony121#js-contribution-activity-description"><img width="322" src="assets/activity.svg" alt="Contributions, active days and best streak over the last 365 days"></a>
-  <a href="https://github.com/SHJony121?tab=repositories"><img width="322" src="assets/languages.svg" alt="Leading language by code size in BlueprintIQ, Blind Shot and Networking"></a>
+  <a href="https://github.com/SHJony121#js-contribution-activity-description"><img width="448" src="assets/activity.svg" alt="Public contributions in the last year, current streak and longest streak"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/SHJony121"><img width="322" src="assets/overview.svg" alt="Public GitHub stats: stars, commits, pull requests, issues and project repositories"></a>
+  <a href="https://github.com/SHJony121?tab=repositories"><img width="322" src="assets/languages.svg" alt="Most used languages by code size across my public repositories"></a>
 </p>
