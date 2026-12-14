@@ -8,12 +8,18 @@
     .caret{fill:#41a212}
     @media (prefers-color-scheme: dark){text{fill:#57c7ff}.caret{fill:#a7f666}}
     @media (prefers-reduced-motion:no-preference){
-      .type{animation:typing 1.35s steps(20,end) both}
-      .cursor{animation:travel 1.35s steps(20,end) both}
+      .type{animation:typing 7s steps(20,end) infinite}
+      .cursor{animation:travel 7s steps(20,end) infinite}
       .caret{animation:blink .75s step-end infinite}
     }
-    @keyframes typing{from{width:0}to{width:426px}}
-    @keyframes travel{from{transform:translateX(-426px)}to{transform:translateX(0)}}
+    @keyframes typing{
+      0%,5%,94%,100%{width:0}
+      24%,74%{width:426px}
+    }
+    @keyframes travel{
+      0%,5%,94%,100%{transform:translateX(-426px)}
+      24%,74%{transform:translateX(0)}
+    }
     @keyframes blink{50%{opacity:0}}
   </style>
   <g clip-path="url(#line)">
