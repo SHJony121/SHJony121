@@ -1,5 +1,7 @@
+<a name="top"></a>
+
 <p align="right">
-  <a href="https://github.com/antonkomarev/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=SHJony121&amp;label=Profile%20views&amp;color=087db5&amp;style=flat" alt="Profile views" height="20"></a>
+  <a href="https://github.com/antonkomarev/github-profile-views-counter" title="Includes a custom starting offset of 1,081"><img src="https://komarev.com/ghpvc/?username=SHJony121&amp;base=1081&amp;label=Profile%20views%20%28custom%20start%29&amp;color=087db5&amp;style=flat" alt="Profile views with a custom starting offset" height="20"></a>
 </p>
 
 <h1 align="center">
@@ -88,5 +90,9 @@
 
 <p align="center">
   <img src="assets/chill.gif" width="350" alt="Yellow duck sipping a drink beside a laptop on fire">
+</p>
+
+<p align="right">
+  <a href="#top">Back to top ↑</a>
 </p>
 
