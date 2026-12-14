@@ -1,7 +1,7 @@
 <a name="top"></a>
 
 <p align="right">
-  <a href="https://github.com/antonkomarev/github-profile-views-counter" title="Includes a custom starting offset of 1,081"><img src="https://komarev.com/ghpvc/?username=SHJony121&amp;base=1081&amp;label=Profile%20views%20%28custom%20start%29&amp;color=087db5&amp;style=flat" alt="Profile views with a custom starting offset" height="20"></a>
+  <a href="https://github.com/antonkomarev/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=SHJony121&amp;base=1081&amp;label=Profile%20views&amp;color=087db5&amp;style=flat" alt="Profile views" height="20"></a>
 </p>
 
 <h1 align="center">
@@ -93,6 +93,6 @@
 </p>
 
 <p align="right">
-  <a href="#top">Back to top ↑</a>
+  <a href="#top"><img src="https://img.shields.io/badge/Back%20to%20Top-%E2%86%91-blue" alt="Back to Top" height="20"></a>
 </p>
 
