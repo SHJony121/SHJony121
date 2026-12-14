@@ -11,8 +11,8 @@
 <p align="center">Currently learning AI and machine learning.</p>
 
 <p align="center">
-  <img src="assets/javascript.gif" width="85" alt="JavaScript" title="JavaScript"> <img src="assets/react.gif" width="85" alt="React" title="React"> <img src="assets/nodejs.gif" width="85" alt="Node.js" title="Node.js">
-  <img src="assets/python.gif" width="85" alt="Python" title="Python"> <img src="assets/scikitlearn.svg" width="85" alt="Learning scikit-learn" title="scikit-learn"> <img src="assets/pytorch.svg" width="85" alt="Learning PyTorch" title="PyTorch"> <img src="assets/git.gif" width="85" alt="Git" title="Git"> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github.gif" width="85" alt="GitHub" title="GitHub"></picture>
+  <img src="assets/javascript.gif" width="75" alt="JavaScript" title="JavaScript"> <img src="assets/react.gif" width="75" alt="React" title="React"> <img src="assets/nodejs.gif" width="75" alt="Node.js" title="Node.js">
+  <img src="assets/python.gif" width="75" alt="Python" title="Python"> <img src="assets/scikitlearn.svg" width="75" alt="Learning scikit-learn" title="scikit-learn"> <img src="assets/pytorch.svg" width="75" alt="Learning PyTorch" title="PyTorch"> <img src="assets/git.gif" width="75" alt="Git" title="Git"> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github.gif" width="75" alt="GitHub" title="GitHub"></picture>
 </p>
 
 <h2>About me</h2>
