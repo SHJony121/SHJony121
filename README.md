@@ -67,5 +67,5 @@
 <h2 align="center">Contribution arcade</h2>
 
 <p align="center">
-  <img width="774" src="assets/pacman.svg" alt="Animated Pac-Man and ghost crossing Jony’s public contribution calendar">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/pacman-dark.svg"><img width="774" src="assets/pacman.svg" alt="Pac-Man and ghosts playing across Jony’s contribution graph"></picture>
 </p>
