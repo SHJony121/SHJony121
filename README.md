@@ -35,9 +35,9 @@
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/shahriar-hasan-jony/" title="LinkedIn"><img src="assets/linkedin.svg" width="24" height="24" alt="LinkedIn"></a>&nbsp;
-  <a href="https://www.facebook.com/shahriar.hasan.7524" title="Facebook"><img src="assets/facebook.svg" width="24" height="24" alt="Facebook"></a>&nbsp;
-  <a href="mailto:shahriarhasan12020@gmail.com" title="Email Jony"><img src="assets/email.svg" width="24" height="24" alt="Email Jony"></a>
+  <a href="https://www.linkedin.com/in/shahriar-hasan-jony/" title="LinkedIn"><img src="assets/linkedin.svg" width="32" height="32" alt="LinkedIn"></a>&nbsp;
+  <a href="https://www.facebook.com/shahriar.hasan.7524" title="Facebook"><img src="assets/facebook.svg" width="32" height="32" alt="Facebook"></a>&nbsp;
+  <a href="mailto:shahriarhasan12020@gmail.com" title="Email Jony"><img src="assets/email.svg" width="32" height="32" alt="Email Jony"></a>
 </p>
 
 <br clear="all">
@@ -68,5 +68,25 @@
 
 <p align="center">
   <a href="https://github.com/SHJony121#js-contribution-activity-description"><picture><source media="(max-width: 660px)" srcset="assets/monthly-mobile.svg"><img width="774" src="assets/monthly.svg" alt="Monthly public contributions over the last year, public repositories, account age and followers"></picture></a>
+</p>
+
+<hr>
+
+<h2 align="center">🎮 Interests 🎮</h2>
+
+<p align="center">
+  <img src="assets/football.webp" width="40" height="40" alt="Football">
+  <img src="assets/gaming.webp" width="40" height="40" alt="Gaming">
+  <img src="assets/music-notes.png" width="40" height="40" alt="Music">
+  <img src="assets/coding.png" width="40" height="40" alt="Coding">
+  <img src="assets/globe.gif" width="40" height="40" alt="Exploring the world">
+  <img src="assets/reading.gif" width="40" height="40" alt="Reading">
+  <img src="assets/dj.gif" width="40" height="40" alt="DJ music">
+</p>
+
+<br>
+
+<p align="center">
+  <img src="assets/chill.gif" width="350" alt="Yellow duck sipping a drink beside a laptop on fire">
 </p>
 
