@@ -63,3 +63,9 @@
 <p align="center">
   <a href="https://github.com/SHJony121#js-contribution-activity-description"><picture><source media="(max-width: 660px)" srcset="assets/monthly-mobile.svg"><img width="774" src="assets/monthly.svg" alt="Monthly public contributions over the last year, public repositories, account age and followers"></picture></a>
 </p>
+
+<h2 align="center">Contribution arcade</h2>
+
+<p align="center">
+  <img width="774" src="assets/pacman.svg" alt="Animated Pac-Man and ghost crossing Jony’s public contribution calendar">
+</p>
