@@ -1,0 +1,32 @@
+name: Refresh profile statistics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 1 * * *'
+
+concurrency:
+  group: profile-statistics
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    if: github.repository == 'SHJony121/SHJony121'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Render the public statistics cards
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/stats.py
+      - name: Update cards when their contents change
+        run: |
+          git add -- assets/activity.svg assets/overview.svg assets/languages.svg assets/monthly.svg assets/monthly-mobile.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public profile statistics"
+          git push
