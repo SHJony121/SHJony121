@@ -8,7 +8,7 @@
   <img src="assets/hi.svg" alt="Hey there, I’m Jony!" width="480">
 </h1>
 
-<h3 align="center">CSE Undergrad at the University of Dhaka</h3>
+<h3 align="center">CSE Undergrad @ University of Dhaka</h3>
 
 <p align="center">Currently learning AI and machine learning.</p>
 
