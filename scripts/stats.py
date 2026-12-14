@@ -336,6 +336,70 @@ def monthly_card(rolling, o, narrow=False):
     return card(width, height, "Monthly public contributions", desc, parts)
 
 
+def pacman_card(rolling):
+    """Animate a Pac-Man-style chase across the verified public calendar."""
+    start, end = min(rolling), max(rolling)
+    first_sunday = start - timedelta(days=(start.weekday() + 1) % 7)
+    weeks = (end - first_sunday).days // 7 + 1
+    step, size = 12, 10
+    left = (774 - weeks * step) / 2 + 6
+    top = 58
+    width = 774
+    total = sum(rolling.values())
+    colors = ["#293347", "#2b8a70", "#31b98a", "#60d4a8", "#a0f0c0"]
+    cells = []
+    for day, count in sorted(rolling.items()):
+        col = (day - first_sunday).days // 7
+        row = (day.weekday() + 1) % 7
+        level = 0 if count == 0 else 1 if count == 1 else 2 if count < 4 else 3 if count < 8 else 4
+        x, y = left + col * step, top + row * step
+        cells.append(f'<rect x="{x:.1f}" y="{y}" width="{size}" height="{size}" rx="2" fill="{colors[level]}"/>')
+
+    months = []
+    seen = set()
+    for day in sorted(rolling):
+        key = (day.year, day.month)
+        if key in seen:
+            continue
+        seen.add(key)
+        col = (day - first_sunday).days // 7
+        x = left + col * step
+        if x < 750:
+            months.append(label(f"{x:.1f}", 48, day.strftime("%b"), 10, SOFT))
+
+    centers = []
+    for row in range(7):
+        columns = range(weeks) if row % 2 == 0 else range(weeks - 1, -1, -1)
+        for col in columns:
+            centers.append((left + col * step + size / 2, top + row * step + size / 2))
+    path = f"M{centers[0][0]:.1f} {centers[0][1]:.1f}" + "".join(
+        f"L{x:.1f} {y:.1f}" for x, y in centers[1:])
+    pacman = f'''<g aria-hidden="true">
+  <path fill="#ffdc62" d="M0 0 L8 -5 A9 9 0 1 0 8 5 Z">
+    <animate attributeName="d" values="M0 0 L8 -5 A9 9 0 1 0 8 5 Z;M0 0 L8 -1 A9 9 0 1 0 8 1 Z;M0 0 L8 -5 A9 9 0 1 0 8 5 Z" dur=".32s" repeatCount="indefinite"/>
+  </path>
+  <animateMotion path="{path}" dur="28s" rotate="auto" repeatCount="indefinite"/>
+</g>'''
+    ghost = f'''<g aria-hidden="true">
+  <path d="M-7 5V-1A7 7 0 0 1 7 -1V5L4 3 2 5 0 3 -2 5 -4 3Z" fill="#ff83b3" stroke="#ffbad3" stroke-width=".8"/>
+  <ellipse cx="-2.5" cy="-1" rx="2" ry="2.5" fill="#fff"/><ellipse cx="2.5" cy="-1" rx="2" ry="2.5" fill="#fff"/>
+  <circle cx="-1.7" cy="-.7" r=".9" fill="#273047"/><circle cx="3.3" cy="-.7" r=".9" fill="#273047"/>
+  <animateMotion path="{path}" begin="1.5s" dur="28s" rotate="auto" repeatCount="indefinite"/>
+</g>'''
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="165" viewBox="0 0 774 165" role="img" aria-labelledby="title desc">
+<title id="title">Pac-Man contribution arcade</title>
+<desc id="desc">Pac-Man and a ghost move across Jony's public GitHub contribution calendar from {start} to {end}, totaling {total} contributions. Regenerated daily.</desc>
+<rect x=".5" y=".5" width="773" height="164" rx="11" fill="#191c2b" stroke="#333c54"/>
+{label(22, 27, 'PAC-MAN CONTRIBUTIONS', 16, BLUE, 700)}
+{label(752, 27, f'{total} public · {end:%d %b %Y}', 12, SOFT, 500, 'end')}
+{''.join(months)}
+{''.join(cells)}
+{pacman}{ghost}
+{label(22, 155, 'A year of public work', 11, SOFT)}
+{label(752, 155, '●  1    ●  2–3    ●  4–7    ●  8+', 11, MINT, 500, 'end')}
+</svg>'''
+
+
 def build(rolling, lifetime, overview, languages, folder):
     cards = {
         "activity.svg": contribution_card(lifetime),
@@ -343,6 +407,7 @@ def build(rolling, lifetime, overview, languages, folder):
         "languages.svg": language_card(languages),
         "monthly.svg": monthly_card(rolling, overview),
         "monthly-mobile.svg": monthly_card(rolling, overview, narrow=True),
+        "pacman.svg": pacman_card(rolling),
     }
     for name, content in cards.items():
         (folder / name).write_text(content, encoding="utf-8")
