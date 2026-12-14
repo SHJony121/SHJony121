@@ -11,7 +11,7 @@ The GIFs are unmodified. The JavaScript and React animations are from GIPHY. The
 - [Git](https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif)
 - [GitHub](https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif)
 
-The language and tool icons and the GitHub and LinkedIn symbols in the contact buttons come from [Devicon](https://github.com/devicons/devicon). These include resizing, color adjustments and motion. All marks belong to their respective owners.
+The language and tool icons, the scikit-learn and PyTorch learning icons, and the Facebook and LinkedIn symbols in the contact buttons come from [Devicon](https://github.com/devicons/devicon). These include resizing, color adjustments and motion. All marks belong to their respective owners.
 
 ## Cool GIFs for GitHub
 

@@ -12,7 +12,7 @@
 
 <p align="center">
   <img src="assets/javascript.gif" width="85" alt="JavaScript" title="JavaScript"> <img src="assets/react.gif" width="85" alt="React" title="React"> <img src="assets/nodejs.gif" width="85" alt="Node.js" title="Node.js">
-  <img src="assets/python.gif" width="85" alt="Python" title="Python"> <img src="assets/git.gif" width="85" alt="Git" title="Git"> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github.gif" width="85" alt="GitHub" title="GitHub"></picture>
+  <img src="assets/python.gif" width="85" alt="Python" title="Python"> <img src="assets/scikitlearn.svg" width="85" alt="Learning scikit-learn" title="scikit-learn"> <img src="assets/pytorch.svg" width="85" alt="Learning PyTorch" title="PyTorch"> <img src="assets/git.gif" width="85" alt="Git" title="Git"> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github.gif" width="85" alt="GitHub" title="GitHub"></picture>
 </p>
 
 <h2>About me</h2>
@@ -31,12 +31,12 @@
 </p>
 
 <p>
-  📬 Find me on LinkedIn or reach me by email.
+  📬 Find me on LinkedIn or Facebook, or reach me by email.
 </p>
 
 <p>
-  <a href="https://github.com/SHJony121?tab=repositories"><img src="assets/github.svg" width="94" alt="GitHub repositories"></a>
   <a href="https://www.linkedin.com/in/shahriar-hasan-jony/"><img src="assets/linkedin.svg" width="105" alt="LinkedIn"></a>
+  <a href="https://www.facebook.com/shahriar.hasan.7524"><img src="assets/facebook.svg" width="113" alt="Facebook"></a>
   <a href="mailto:shahriarhasan12020@gmail.com"><img src="assets/email.svg" width="83" alt="Email Jony"></a>
 </p>
 
