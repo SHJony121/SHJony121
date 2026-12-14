@@ -1,8 +1,10 @@
 <h1 align="center">
-  <img src="assets/hi.svg" alt="Hi, I’m Jony!" width="480">
+  <img src="assets/hi.svg" alt="Hey there, I’m Jony!" width="480">
 </h1>
 
-<h3 align="center">Full-Stack Developer</h3>
+<h3 align="center">CSE Undergrad at the University of Dhaka</h3>
+
+<p align="center">Currently learning AI and machine learning.</p>
 
 <p align="center">
   <img src="assets/javascript.gif" width="85" alt="JavaScript" title="JavaScript"> <img src="assets/react.gif" width="85" alt="React" title="React"> <img src="assets/nodejs.gif" width="85" alt="Node.js" title="Node.js">
