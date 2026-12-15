@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="384" height="200" viewBox="0 -3 384 200" role="img" aria-labelledby="title desc">
-<title id="title">Public contribution streaks</title><desc id="desc">148 lifetime public contributions since 1 Feb 2019. Current streak of 1 days. Longest streak of 5 days.</desc>
+<title id="title">Public contribution streaks</title><desc id="desc">188 lifetime public contributions since 1 Feb 2019. Current streak of 2 days. Longest streak of 5 days.</desc>
 <style>
 text{font-family:'Segoe UI',-apple-system,Arial,sans-serif;font-variant-numeric:tabular-nums}
 @media (prefers-reduced-motion:no-preference){
@@ -14,12 +14,12 @@ text{font-family:'Segoe UI',-apple-system,Arial,sans-serif;font-variant-numeric:
 <circle cx="192" cy="75" r="39" fill="none" stroke="#84b4ff" stroke-width="4"/>
 <rect x="179" y="22" width="26" height="20" fill="#191c2b"/>
 <g transform="translate(181 18)"><path class="flame" fill="#5de4d1" d="M12 0C15 8 7 8 9 15Q4 13 5 8C-4 19 5 27 12 26C23 26 27 10 12 0Z"/><path fill="#191c2b" d="M13 13C14 17 7 18 9 22C12 28 20 20 13 13Z"/></g>
-<text x="64" y="85" font-size="30" fill="#84b4ff" font-weight="700" text-anchor="middle">148</text>
+<text x="64" y="85" font-size="30" fill="#84b4ff" font-weight="700" text-anchor="middle">188</text>
 <text x="64" y="139" font-size="13.5" fill="#f3f5ff" font-weight="600" text-anchor="middle">Contributions</text>
 <text x="64" y="163" font-size="12" fill="#b7c0da" font-weight="500" text-anchor="middle">Since Feb 2019</text>
-<text x="192" y="85" font-size="30" fill="#c299ff" font-weight="700" text-anchor="middle">1</text>
+<text x="192" y="85" font-size="30" fill="#c299ff" font-weight="700" text-anchor="middle">2</text>
 <text x="192" y="139" font-size="13.5" fill="#5de4d1" font-weight="600" text-anchor="middle">Current streak</text>
-<text x="192" y="163" font-size="12" fill="#b7c0da" font-weight="500" text-anchor="middle">14 Dec 2026</text>
+<text x="192" y="163" font-size="12" fill="#b7c0da" font-weight="500" text-anchor="middle">14–15 Dec 2026</text>
 <text x="320" y="85" font-size="30" fill="#84b4ff" font-weight="700" text-anchor="middle">5</text>
 <text x="320" y="139" font-size="13.5" fill="#f3f5ff" font-weight="600" text-anchor="middle">Longest streak</text>
 <text x="320" y="163" font-size="12" fill="#b7c0da" font-weight="500" text-anchor="middle">11–15 Oct 2026</text>
