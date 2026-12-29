@@ -21,7 +21,7 @@ text{font-family:'Segoe UI',-apple-system,Arial,sans-serif;font-variant-numeric:
 <text x="48" y="146" font-size="15" fill="#f3f5ff" font-weight="500" text-anchor="start">10 followers</text>
 <path d="M22 169H362" stroke="#35415c"/>
 <text x="25" y="201" font-size="15" fill="#5de4d1" font-weight="650" text-anchor="start">Monthly contributions</text>
-<text x="363" y="201" font-size="11.5" fill="#b7c0da" font-weight="500" text-anchor="end">28 Dec 2025 – 28 Dec 2026</text>
+<text x="363" y="201" font-size="11.5" fill="#b7c0da" font-weight="500" text-anchor="end">28 Dec 2025 – 29 Dec 2026</text>
 <defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#ca9cff" stop-opacity=".96"/><stop offset="1" stop-color="#9267fd" stop-opacity=".35"/></linearGradient></defs>
 <path d="M29 337H338" stroke="#35415c"/>
 <text x="347" y="341" font-size="11" fill="#b7c0da" font-weight="500" text-anchor="start">0</text>
